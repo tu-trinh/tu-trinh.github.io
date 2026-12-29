@@ -8,7 +8,7 @@ Preview it with `npm run dev`, then open http://localhost:4321. Changes show up 
 |---|---|
 | Greeting and bio | `src/content/about.md` |
 | Papers | `src/content/papers/`, one file each |
-| News | `src/content/news.yaml` |
+| News | `src/content/news.md` |
 | Experience and education | `src/content/experience.yaml`, `src/content/education.yaml` |
 | Piano and tennis | `src/content/off-the-clock.md` |
 | Blog posts | copy `src/content/blog/_template.md` |

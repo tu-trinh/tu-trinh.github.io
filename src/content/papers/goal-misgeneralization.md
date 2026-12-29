@@ -1,7 +1,7 @@
 ---
 title: Getting By Goal Misgeneralization With a Little Help From a Mentor
 authors: Tu Trinh, Mohamad H. Danesh, Nguyen X. Khanh, Benjamin Plaut
-venue: arXiv
+venue: Towards Safe & Trustworthy Agents Workshop, NeurIPS 2024
 year: 2024
 topic: ask
 order: 4

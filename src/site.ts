@@ -4,7 +4,7 @@ export const description = 'Tu (Alina) Trinh, AI researcher.';
 
 export const links = [
   { label: 'Google Scholar', url: 'https://scholar.google.com/citations?user=jiz8XGkAAAAJ&hl=en' },
-  { label: 'X', url: 'https://x.com/thetututrain' },
+  { label: 'Twitter', url: 'https://x.com/thetututrain' },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/tu-trinh/' },
   { label: 'GitHub', url: 'https://github.com/tu-trinh' },
   { label: 'Email', url: 'mailto:tutrinh@berkeley.edu' },

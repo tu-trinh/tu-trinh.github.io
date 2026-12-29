@@ -1,11 +1,11 @@
 ---
 title: Practical Alignment Requires More Than Learning from Human Feedback
 authors: Tu Trinh, K. X. Nguyen
-year: 2026
+year: 2025
 topic: safety
 order: 10
 links:
-  - label: Google Scholar
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jiz8XGkAAAAJ&citation_for_view=jiz8XGkAAAAJ:Tyk-4Ss8FVUC
+  - label: Paper
+    url: https://openreview.net/forum?id=wGnku5Av5r
 ---
-<mark>Blurb and venue to add</mark>
+What happens when agents trained to please people meet people whose preferences are fallible? This paper explores the what-ifs of human-AI collaboration when both sides can get it wrong.
