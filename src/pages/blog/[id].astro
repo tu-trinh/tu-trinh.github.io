@@ -10,7 +10,7 @@ const { Content } = await render(post);
 const date = post.data.date.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
 ---
 <Base title={post.data.title} description={post.data.description}>
-  <h1>{post.data.title}</h1>
+  <h1 class="post-title">{post.data.title}</h1>
   <p class="lead">{date}</p>
   <div class="prose"><Content /></div>
 </Base>

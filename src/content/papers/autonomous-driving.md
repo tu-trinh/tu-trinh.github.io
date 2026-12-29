@@ -3,8 +3,9 @@ title: Efficient Game-Theoretic Planning with Prediction Heuristic for Socially-
 authors: Chenran Li, Tu Trinh, Letian Wang, Changliu Liu, Masayoshi Tomizuka, Wei Zhan
 venue: IROS 2022 and IEEE Robotics and Automation Letters
 year: 2022
-topic: earlier
-order: 13
+released: 2022-07-08
+image: ./autonomous-driving.png
+imageAlt: "Diagram of possible driving states over time, with the predicted trajectories highlighted"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2207.03673

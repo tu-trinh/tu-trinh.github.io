@@ -16,5 +16,5 @@ for (let i = 0; i < newsParts.length; i += 2) news.push({ date: newsParts[i], ht
 export const experience: Role[] = parse(experienceText);
 export const education: Role[] = parse(educationText);
 
-export const papers = (await getCollection('papers')).sort((a, b) => a.data.order - b.data.order);
+export const papers = (await getCollection('papers')).sort((a, b) => +b.data.released - +a.data.released);
 export const posts = (await getCollection('blog')).sort((a, b) => +b.data.date - +a.data.date);

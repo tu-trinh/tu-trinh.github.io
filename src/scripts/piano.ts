@@ -14,13 +14,15 @@ const store = {
 /* ---------- sound ---------- */
 // Real grand piano recordings, credited in public/piano/CREDITS.txt. Notes in between are
 // the nearest recording played slightly faster or slower, never by more than a semitone.
+// "volume" makes every key sound equally loud, measured the way ears hear pitch (A-weighting).
 const RECORDED = [
-  { file: 'C4', freq: 261.63 },
-  { file: 'Ds4', freq: 311.13 },
-  { file: 'Fs4', freq: 369.99 },
-  { file: 'A4', freq: 440 },
-  { file: 'C5', freq: 523.25 },
+  { file: 'C4', freq: 261.63, volume: 0.97 },
+  { file: 'Ds4', freq: 311.13, volume: 1.14 },
+  { file: 'Fs4', freq: 369.99, volume: 1.01 },
+  { file: 'A4', freq: 440, volume: 1.40 },
+  { file: 'C5', freq: 523.25, volume: 1.29 },
 ];
+const VOLUME = 0.7; // how loud the whole piano is
 const RING = 0.7; // seconds a key is held before it lifts: raise for longer notes
 
 let ctx: AudioContext | undefined;
@@ -64,7 +66,7 @@ async function play(key: HTMLElement, delay = 0, ring = RING) {
   ringing.add(damper);
   source.addEventListener('ended', () => ringing.delete(damper));
   const t = ctx.currentTime + delay;
-  gain.gain.value = 0.9;
+  gain.gain.value = VOLUME * RECORDED[n].volume;
   gain.gain.setTargetAtTime(0, t + ring, 0.1); // the damper coming down
   source.start(t);
   source.stop(t + ring + 1.2);

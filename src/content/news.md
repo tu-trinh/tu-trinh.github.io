@@ -58,7 +58,7 @@ I was invited to speak about our browser agent safety work at the [Web Agents wo
 
 ## Dec 15, 2024
 
-Our paper on [getting by goal misgeneralization with a little help from a mentor](https://arxiv.org/abs/2410.21052) was presented at the Towards Safe & Trustworthy Agents workshop at NeurIPS 2024! We share that letting agents ask for help makes them more reliable in unfamiliar situations, though the best method to detect _when_ to ask for help is yet unclear.
+Our paper on [getting by goal misgeneralization with a little help from a mentor](https://arxiv.org/abs/2410.21052) was presented at the Towards Safe & Trustworthy Agents workshop at NeurIPS 2024! Letting agents ask for help makes them more reliable, but the best method to detect _when_ to ask for help is yet unclear.
 
 ## Dec 12, 2024
 

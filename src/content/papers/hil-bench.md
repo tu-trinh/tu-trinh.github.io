@@ -4,11 +4,9 @@ authors: Tu Trinh*, Mohamed Elfeki*, Guangze Luo, Kelvin Luu, Nathan Hunt, Ernes
 marks: "* Equal contribution"
 venue: ICLR 2027
 year: 2027
-topic: ask
-order: 1
-featured: true
-image: ./hil-bench.svg
-imageAlt: A path that stops at a gap, where the agent asks a question
+released: 2026-04-10
+image: ./hil-bench.png
+imageAlt: "Bar chart: models pass 75 to 89% of tasks with full information, but only 4 to 24% when they must ask for it"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2604.09408

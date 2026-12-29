@@ -1,4 +1,4 @@
-// Site-wide settings: your name, links, menu and research topics.
+// Site-wide settings: your name, links and menu.
 export const name = 'Tu (Alina) Trinh';
 export const description = 'Tu (Alina) Trinh, AI researcher.';
 
@@ -8,14 +8,6 @@ export const links = [
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/tu-trinh/' },
   { label: 'GitHub', url: 'https://github.com/tu-trinh' },
   { label: 'Email', url: 'mailto:tutrinh@berkeley.edu' },
-];
-
-// Headings on the Research page, in order. Each paper picks one with "topic".
-export const topics = [
-  { id: 'ask', heading: 'Knowing when to ask for help' },
-  { id: 'safety', heading: 'Safety and misuse' },
-  { id: 'agents', heading: 'Agents at work' },
-  { id: 'earlier', heading: 'Earlier work' },
 ];
 
 // White keys, C to B. "note" is the pitch in hertz.

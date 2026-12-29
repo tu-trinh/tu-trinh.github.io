@@ -4,11 +4,9 @@ authors: Priyanshu Kumar*, Elaine Lau†, Saranya Vijayakumar†, Tu Trinh†, S
 marks: "* First author. † Core author"
 venue: ICLR 2025. Invited talk, Web Agents @ AAAI 2025
 year: 2025
-topic: safety
-order: 5
-featured: true
-image: ./browser-agent-jailbreaks.svg
-imageAlt: A browser window holding 100 dots, 98 of them filled
+released: 2024-10-11
+image: ./browser-agent-jailbreaks.png
+imageAlt: "Bar chart: eight models attempt far more harmful behaviors as browser agents than in chat"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2410.13886

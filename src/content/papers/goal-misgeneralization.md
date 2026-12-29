@@ -3,11 +3,9 @@ title: Getting By Goal Misgeneralization With a Little Help From a Mentor
 authors: Tu Trinh, Mohamad H. Danesh, Nguyen X. Khanh, Benjamin Plaut
 venue: Towards Safe & Trustworthy Agents Workshop, NeurIPS 2024
 year: 2024
-topic: ask
-order: 4
-featured: true
-image: ./goal-misgeneralization.svg
-imageAlt: An agent running past the coin it was meant to collect
+released: 2024-10-28
+image: ./goal-misgeneralization.png
+imageAlt: "Two game screenshots: the coin is at the far right in training and in the middle in testing"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2410.21052

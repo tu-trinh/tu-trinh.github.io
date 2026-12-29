@@ -4,11 +4,9 @@ authors: Alexandra Souly*, Qingyuan Lu*, Dillon Bowen*, Tu Trinh†, Elvis Hsieh
 marks: "* Primary contributor. † Equal contribution. ‡ Equal advising"
 venue: NeurIPS 2024
 year: 2024
-topic: safety
-order: 2
-featured: true
-image: ./strongreject.svg
-imageAlt: An open padlock on an empty box
+released: 2024-02-15
+image: ./strongreject.png
+imageAlt: "Overview of StrongREJECT: its prompts are higher quality than those in other benchmarks, and its grader is more accurate"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2402.10260

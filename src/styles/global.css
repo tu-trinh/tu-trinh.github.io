@@ -19,6 +19,10 @@ section{margin-top:76px}
 .about p{margin-top:20px;font-size:1.12rem}
 /* section headers on the About page: smallest (phones), scaling, largest (computers) */
 .about~section>h2{font-size:clamp(1.95rem,3.4vw,2.15rem)}
+/* Tennis-ball rectangle behind headings. inset = top, right, bottom, left: a bigger top starts it lower,
+   a more negative right or bottom sticks out further. em sizes scale with the heading. */
+main>h1:not(.post-title),section>h2,.clock>h2{position:relative;z-index:0;width:fit-content}
+main>h1:not(.post-title)::before,section>h2::before,.clock>h2::before{content:'';position:absolute;z-index:-1;inset:.47em -10px -.09em 10px;background:#D4E63A}
 .photo{display:block;width:100%;height:auto;border-radius:8px}
 .links{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;padding:0;margin:24px 0 0;font-weight:500}
 mark{background:#eef7b0;color:#3d4710;padding:1px 6px;border-radius:3px;font-size:.92em}
@@ -28,13 +32,13 @@ mark{background:#eef7b0;color:#3d4710;padding:1px 6px;border-radius:3px;font-siz
 .when{color:var(--soft)}
 .news-text p+p{margin-top:10px}
 .paper{display:grid;grid-template-columns:300px 1fr;gap:34px;margin-top:40px;align-items:start}
-.paper img{width:100%;height:auto;display:block;border-radius:8px}
+.paper img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}
 .by{color:var(--soft);font-size:.95rem;margin-top:6px}
 .by strong{color:var(--ink);font-weight:700}.by+.by{margin-top:2px}.marks{display:block;font-size:.85rem}
 .blurb{margin-top:10px;}
 .acts{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px;font-weight:600}
 .paper.small{display:block;margin:0;padding:20px 0;border-top:1px solid var(--line)}
-.group{margin-top:64px}.group h2{margin-bottom:22px}.group .paper:not(.small){margin:0 0 40px}
+.papers{margin-top:32px}.papers .paper{margin:0;padding:28px 0;border-top:1px solid var(--line)}
 .lead{margin-top:14px;color:var(--soft)}
 .role{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:16px 0;border-top:1px solid var(--line)}
 .role p{grid-column:1/-1;margin-top:6px;}

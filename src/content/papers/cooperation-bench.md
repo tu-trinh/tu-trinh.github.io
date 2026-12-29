@@ -3,11 +3,9 @@ title: "Cooperation Bench: Tools Are Easy, People Are Hard"
 authors: Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu, et al.
 venue: arXiv
 year: 2026
-topic: ask
-order: 3
-featured: true
-image: ./cooperation-bench.svg
-imageAlt: Three speech bubbles reading ask, wait and tell
+released: 2026-12-09
+image: ./cooperation-bench.png
+imageAlt: "Two comic panels from the paper: every tool works for the agent, but it asks nobody and tells nobody"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2612.15271

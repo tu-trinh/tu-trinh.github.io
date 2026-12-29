@@ -1,9 +1,10 @@
 ---
 title: Practical Alignment Requires More Than Learning from Human Feedback
-authors: Tu Trinh, K. X. Nguyen
+authors: Nguyen X. Khanh, Tu Trinh
 year: 2025
-topic: safety
-order: 10
+released: 2025-12-09
+image: ./practical-alignment.png
+imageAlt: "Cartoon: a robot wrongly says the door is open, which changes the person's picture of the world, so they pick the worse plan"
 links:
   - label: Paper
     url: https://openreview.net/forum?id=wGnku5Av5r

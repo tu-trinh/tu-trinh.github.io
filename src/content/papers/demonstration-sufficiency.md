@@ -3,8 +3,9 @@ title: Autonomous Assessment of Demonstration Sufficiency via Bayesian Inverse R
 authors: Tu Trinh, Haoyu Chen, Daniel S. Brown
 venue: HRI 2024
 year: 2024
-topic: ask
-order: 8
+released: 2022-11-17
+image: ./demonstration-sufficiency.png
+imageAlt: "Diagram: a robot checks whether it has seen enough demonstrations, then learns a policy"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2211.15542

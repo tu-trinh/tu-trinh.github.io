@@ -3,8 +3,9 @@ title: Probabilities of Chat LLMs Are Miscalibrated but Still Predict Correctnes
 authors: Benjamin Plaut, Nguyen X. Khanh, Tu Trinh
 venue: TMLR 2025
 year: 2025
-topic: ask
-order: 7
+released: 2024-02-20
+image: ./llm-probabilities.png
+imageAlt: "Scatter plot: models with higher question-answering accuracy also have higher AUROC"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2402.13213

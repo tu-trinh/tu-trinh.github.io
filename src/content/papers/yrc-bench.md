@@ -3,8 +3,9 @@ title: "YRC-Bench: A Benchmark for Learning to Coordinate with Experts"
 authors: Mohamad H. Danesh, Nguyen X. Khanh, Tu Trinh, Benjamin Plaut
 venue: TMLR 2025
 year: 2025
-topic: ask
-order: 6
+released: 2025-02-13
+image: ./yrc-bench.png
+imageAlt: "Comic: an agent trains alone, then meets an expert at test time"
 links:
   - label: Paper
     url: https://arxiv.org/abs/2502.09583
