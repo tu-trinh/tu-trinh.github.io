@@ -1,0 +1,16 @@
+---
+// The menu. Its behaviour is in src/scripts/piano.ts and its look in src/styles/piano.css.
+import Ball from './Ball.astro';
+import { whiteKeys, blackKeys, highC } from '../site';
+const current = whiteKeys.findIndex((k) => k.path === (Astro.url.pathname.replace(/(\.html)?\/?$/, '') || '/') || (k.path !== '/' && Astro.url.pathname.startsWith(k.path + '/')));
+---
+<nav id="site-piano" aria-label="Main">
+  {whiteKeys.map((k, i) => (
+    <a class="key" href={k.path} data-note={k.note} aria-current={i === current ? 'page' : undefined}><span>{k.label}</span></a>
+  ))}
+  {blackKeys.map((k) => (
+    <button class="black" type="button" tabindex="-1" aria-label={`Play ${k.label}`} data-note={k.note} style={`left:${(k.at / whiteKeys.length) * 100}%`}></button>
+  ))}
+  <button id="site-high-c" type="button" aria-label={highC.label} data-note={highC.note}><span aria-hidden="true">{highC.label}</span></button>
+  <i id="site-rest" class="ball" aria-hidden="true" hidden={current < 0} style={`left:${((current + 0.5) / whiteKeys.length) * 100}%`}><Ball /></i>
+</nav>

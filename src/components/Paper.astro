@@ -1,0 +1,24 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+interface Props { paper: CollectionEntry<'papers'> }
+const { paper } = Astro.props;
+const { title, authors, marks, venue, year, image, imageAlt, links, featured } = paper.data;
+const { Content } = await render(paper);
+// Your name in bold, along with any mark after it.
+const [before, me = '', after = ''] = authors.split(/((?:Tu|T\.) Trinh[*†‡]?)/);
+const where = venue && year && !venue.includes(String(year)) ? `${venue}, ${year}` : venue ?? year;
+const figure = featured && image;
+---
+<article class={figure ? 'paper' : 'paper small'}>
+  {figure && (figure.format === 'svg'
+    ? <img src={figure.src} width={figure.width} height={figure.height} alt={imageAlt} />
+    : <Image src={figure} width={600} alt={imageAlt} />)}
+  <div>
+    <h3>{title}</h3>
+    <p class="by">{before}<strong>{me}</strong>{after}</p>
+    {(where || marks) && <p class="by">{where}{marks && <span class="marks">{marks}</span>}</p>}
+    <div class="blurb"><Content /></div>
+    {links.length > 0 && <div class="acts">{links.map((l) => <a href={l.url}>{l.label}</a>)}</div>}
+  </div>
+</article>

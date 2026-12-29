@@ -1,0 +1,4 @@
+Salamander Grand Piano, recorded by Alexander Holm (Yamaha C5).
+Licensed under Creative Commons Attribution 3.0: https://creativecommons.org/licenses/by/3.0/
+MP3 versions from the Tone.js audio collection: https://github.com/Tonejs/audio
+The website plays them at slightly different speeds to cover the notes in between.

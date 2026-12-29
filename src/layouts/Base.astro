@@ -1,0 +1,39 @@
+---
+// The frame around every page: head, name, piano.
+import { ClientRouter } from 'astro:transitions';
+import Ball from '../components/Ball.astro';
+import Piano from '../components/Piano.astro';
+import * as site from '../site';
+import '../styles/global.css';
+import '../styles/piano.css';
+interface Props { title?: string; description?: string }
+const { title, description = site.description } = Astro.props;
+const fullTitle = title ? `${title} | ${site.name}` : site.name;
+---
+<!doctype html>
+<html lang="en" transition:animate="none">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL('/photo.jpg', Astro.site)} />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" />
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="skip" href="#site-main">Skip to content</a>
+    {/* Kept alive between pages, so notes ring on and the ball can hop */}
+    <header transition:persist="header">
+      <div class="bar">
+        <div class="who"><a class="name" href="/">{site.name}</a><button id="site-sound" type="button">Sound on</button></div>
+        <Piano />
+      </div>
+      <div id="site-flyer" class="ball" aria-hidden="true" hidden><Ball /></div>
+    </header>
+    <main id="site-main" tabindex="-1"><slot /></main>
+    <script>import '../scripts/piano';</script>
+  </body>
+</html>

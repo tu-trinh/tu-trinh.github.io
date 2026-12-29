@@ -1,0 +1,9 @@
+---
+import type { NewsItem } from '../data';
+interface Props { items: NewsItem[] }
+---
+<ul class="dated">
+  {Astro.props.items.map((n) => (
+    <li><span class="when">{n.date}</span><span>{n.text} {n.url && <a href={n.url}>Read it</a>}</span></li>
+  ))}
+</ul>

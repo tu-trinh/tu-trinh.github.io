@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsList from '../components/NewsList.astro';
+import { news } from '../data';
+---
+<Base title="News"><h1>News</h1><NewsList items={news} /></Base>

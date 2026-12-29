@@ -1,0 +1,10 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { posts: CollectionEntry<'blog'>[] }
+const month = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+---
+<ul class="dated">
+  {Astro.props.posts.map((p) => (
+    <li><span class="when">{month(p.data.date)}</span><a href={`/blog/${p.id}`}>{p.data.title}</a></li>
+  ))}
+</ul>

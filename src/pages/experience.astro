@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import RoleList from '../components/RoleList.astro';
+import { experience, education } from '../data';
+---
+<Base title="Experience">
+  <h1>Experience</h1>
+  <RoleList roles={experience} />
+  <section><h2>Education</h2><RoleList roles={education} /></section>
+</Base>

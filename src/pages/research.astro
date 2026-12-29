@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import Paper from '../components/Paper.astro';
+import { papers } from '../data';
+import { topics } from '../site';
+const groups = topics.map((t) => {
+  const all = papers.filter((p) => p.data.topic === t.id);
+  return { ...t, papers: [...all.filter((p) => p.data.featured), ...all.filter((p) => !p.data.featured)] };
+});
+---
+<Base title="Research">
+  <h1>Research</h1>
+  {groups.filter((g) => g.papers.length > 0).map((g) => (
+    <section class="group"><h2>{g.heading}</h2>{g.papers.map((p) => <Paper paper={p} />)}</section>
+  ))}
+</Base>

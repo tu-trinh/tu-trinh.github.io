@@ -1,0 +1,13 @@
+---
+import type { Role } from '../data';
+interface Props { roles: Role[]; brief?: boolean }
+const { roles, brief = false } = Astro.props;
+---
+<div class="roles">
+  {roles.map((r) => (
+    <div class="role">
+      <span><strong>{r.place}</strong><br />{r.role}</span><span class="when">{r.dates}</span>
+      {!brief && r.description && <p>{r.description}</p>}
+    </div>
+  ))}
+</div>
