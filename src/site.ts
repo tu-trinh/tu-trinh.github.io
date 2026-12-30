@@ -32,3 +32,9 @@ export const blackKeys = [
 
 // The hidden key after the last one.
 export const highC = { label: 'Complete the octave!', note: 523.25 };
+
+// Fonts for the whole site. Any Google Font works: give its name and the weights (thicknesses) to load.
+export const fonts = {
+  heading: 'Onest', headingWeights: '500;700',
+  text: 'Instrument Sans', textWeights: '400;500;600',
+};

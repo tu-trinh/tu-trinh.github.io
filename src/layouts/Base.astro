@@ -8,10 +8,13 @@ import '../styles/global.css';
 import '../styles/piano.css';
 interface Props { title?: string; description?: string }
 const { title, description = site.description } = Astro.props;
+const { heading, headingWeights, text, textWeights } = site.fonts;
+const family = (name: string, weights: string) => `family=${name.replaceAll(' ', '+')}:wght@${weights}`;
+const fontsUrl = `https://fonts.googleapis.com/css2?${family(heading, headingWeights)}&${family(text, textWeights)}&display=swap`;
 const fullTitle = title ? `${title} | ${site.name}` : site.name;
 ---
 <!doctype html>
-<html lang="en" transition:animate="none">
+<html lang="en" style={`--heading:"${heading}";--text:"${text}"`} transition:animate="none">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -20,7 +23,7 @@ const fullTitle = title ? `${title} | ${site.name}` : site.name;
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={new URL('/photo.jpg', Astro.site)} />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href={fontsUrl} />
     <ClientRouter />
   </head>
   <body>

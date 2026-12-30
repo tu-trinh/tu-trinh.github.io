@@ -23,7 +23,7 @@ const RECORDED = [
   { file: 'C5', freq: 523.25, volume: 1.29 },
 ];
 const VOLUME = 0.7; // how loud the whole piano is
-const RING = 0.7; // seconds a key is held before it lifts: raise for longer notes
+const RING = 0.6; // seconds a key is held before it lifts: raise for longer notes
 
 let ctx: AudioContext | undefined;
 let soundOn = store.get('sound') !== 'off';
