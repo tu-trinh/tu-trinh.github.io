@@ -1,6 +1,6 @@
 ---
 title: "Cooperation Bench: Tools Are Easy, People Are Hard"
-authors: Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu, et al.
+authors: Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu, Isaac Ng, Mateusz Cikowski, Revan Aleti, Renxiong Wang, Nikhil Thakur, Kai Hackney, Alexander Schwartzman, Judah Engel, Christina Ba, Minglai Yang, Christopher Wang, Chen Yang, Guangze Luo, Soham Dinesh Tiwari, Vaibhav Shah, Pablo Paniagua, Tejas Polakam, Mark Kejian Shi, Sunjie Hou, Mohamed Elfeki, Andrew Park, Yuan Xue, Daniel Yue Zhang
 venue: arXiv
 year: 2026
 released: 2026-12-09

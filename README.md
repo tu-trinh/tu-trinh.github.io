@@ -7,7 +7,7 @@ Preview it with `npm run dev`, then open http://localhost:4321. Changes show up 
 | To change | Edit |
 |---|---|
 | Greeting and bio | `src/content/about.md` |
-| Papers | `src/content/papers/`, one file each |
+| Papers | copy `src/content/papers/_template.md`, one file each |
 | News | `src/content/news.md` |
 | Experience and education | `src/content/experience.yaml`, `src/content/education.yaml` |
 | Piano and tennis | `src/content/off-the-clock.md` |
@@ -16,6 +16,7 @@ Preview it with `npm run dev`, then open http://localhost:4321. Changes show up 
 | Resume and photo | replace `public/resume.pdf`, `public/photo.jpg` |
 
 Papers are sorted by `released`, the date they first came out, newest first. The home page shows the five newest.
+List every author in the paper's file. `src/authors.ts` has the rules and shortens long lists.
 The image sits next to the paper's file and can be a PNG, JPG or SVG.
 
 ## How it's built

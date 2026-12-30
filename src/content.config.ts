@@ -7,7 +7,7 @@ const papers = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
-      authors: z.string(),
+      authors: z.string(), // everyone, following the rules in src/authors.ts
       marks: z.string().optional(),
       venue: z.string().optional(),
       year: z.number().optional(),

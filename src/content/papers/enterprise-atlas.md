@@ -1,7 +1,7 @@
 ---
 title: "Enterprise Atlas: Agentic Co."
-authors: K. Luu*, T. Trinh*, M. Yang*, C. Ba, E. Widjojo, K. Hackney, C. Boornazian, H. Li, et al.
-marks: "* Equal contribution"
+authors: Kelvin Luu*, Tu Trinh*, Minglai Yang*, Christina Ba†, Evan Honggo Widjojo†, Kai Hackney†, Corey Boornazian†, Helen Li†, Razvan-Gabriel Dumitru, Alec Gutmanstein, Mateusz Cikowski, Edgar Arakelyan, Rafael Cruz, Lily Ma, Davy Wang, Isaac Ng, Mila Avagimova, Julio Reyna, Daniela Ortiz, Chen Yang, Ali Faraj, Renxiong Wang, Corey Hu, Soham Tiwari, Sunjie Hou, Daniel Yue Zhang, Yuan (Emily) Xue, Mohamed Elfeki
+marks: "* Equal contribution. † Core contributor"
 venue: Preprint
 year: 2026
 released: 2026-12-22
