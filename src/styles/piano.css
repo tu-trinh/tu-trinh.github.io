@@ -21,9 +21,7 @@ header{position:fixed;inset:0 0 auto;z-index:20;background:var(--page);border-bo
 @media(hover:hover){#site-high-c:hover span{opacity:1;visibility:visible}}
 @media(max-width:1150px){#site-piano{margin-right:var(--kw)}}
 .ball{width:14px;height:14px}.ball svg{display:block;width:100%;height:100%}
-#site-rest{position:absolute;z-index:3;top:calc(var(--bh) + 9px);margin-left:-7px;pointer-events:none;transition:left .45s ease}
-#site-rest.hop{animation:hop .45s ease}
-@keyframes hop{50%{transform:translateY(-46px)}}
+#site-rest{position:absolute;z-index:3;top:calc(var(--bh) + 9px);margin-left:-7px;pointer-events:none}
 #site-flyer{position:fixed;left:-7px;top:-7px;z-index:30;pointer-events:none}
 
 @media(max-width:860px){

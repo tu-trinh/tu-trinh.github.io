@@ -116,6 +116,32 @@ function currentKey() {
   });
 }
 
+// The header is lifted out and put back during a page change, which cancels anything moving in it.
+// So note where the ball is just before, and bounce it from there afterwards.
+let ballWas: DOMRect | undefined;
+document.addEventListener('astro:before-swap', () => { ballWas = rest.hidden ? undefined : rest.getBoundingClientRect(); });
+
+function bounceFrom(was: DOMRect) {
+  const now = rest.getBoundingClientRect();
+  const dx = was.left - now.left;
+  const dy = was.top - now.top;
+  const far = Math.abs(dx);
+  const height = Math.min(72, 34 + far * 0.12);
+  const FLIGHT = 0.74; // share of the time spent in the air, the rest is a small second bounce
+  const steps = 40;
+  const frames = Array.from({ length: steps + 1 }, (_, n) => {
+    const t = n / steps;
+    const p = Math.min(1, t / FLIGHT);
+    const q = Math.max(0, (t - FLIGHT) / (1 - FLIGHT));
+    const up = 4 * height * p * (1 - p) + 4 * height * 0.14 * q * (1 - q);
+    return { transform: `translate(${dx * (1 - p)}px,${dy * (1 - p) - up}px) rotate(${-Math.sign(dx) * 360 * p}deg)` };
+  });
+  const flight = rest.animate(frames, { duration: Math.min(850, 520 + far * 0.7) });
+  // Wait at the old key until the new page has been drawn, so no frames are skipped.
+  flight.pause();
+  requestAnimationFrame(() => requestAnimationFrame(() => flight.play()));
+}
+
 document.addEventListener('astro:after-swap', () => {
   stopServe();
   const i = document.querySelector('.out') ? -1 : currentKey();
@@ -123,9 +149,7 @@ document.addEventListener('astro:after-swap', () => {
   rest.hidden = i < 0;
   if (i < 0) return;
   rest.style.left = `${((i + 0.5) / keys.length) * 100}%`;
-  rest.classList.remove('hop');
-  void rest.offsetWidth; // restarts the animation
-  rest.classList.add('hop');
+  if (ballWas && !calm) bounceFrom(ballWas);
 });
 
 /* ---------- serve ----------
