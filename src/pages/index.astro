@@ -5,7 +5,7 @@ import Paper from '../components/Paper.astro';
 import PostList from '../components/PostList.astro';
 import RoleList from '../components/RoleList.astro';
 import { Content as Bio, frontmatter } from '../content/about.md';
-import { news, papers, posts, experience } from '../data';
+import { news, paperPreviews, experiencePreviews, posts } from '../data';
 import { links } from '../site';
 ---
 <Base>
@@ -18,7 +18,7 @@ import { links } from '../site';
     <img class="photo" src="/photo.jpg" width="840" height="1050" alt="Alina Trinh, smiling, in front of green trees" />
   </div>
   <section><h2>News</h2><NewsList items={news.slice(0, 3)} /><a class="more" href="/news">See all news →</a></section>
-  <section><h2>Research</h2>{papers.slice(0, 5).map((p) => <Paper paper={p} />)}<a class="more" href="/research">See all research →</a></section>
-  <section><h2>Experience</h2><RoleList roles={experience} brief /><a class="more" href="/experience">See all experience →</a></section>
+  <section><h2>Research</h2>{paperPreviews.map((p) => <Paper paper={p} />)}<a class="more" href="/research">See all research →</a></section>
+  <section><h2>Experience</h2><RoleList roles={experiencePreviews} brief /><a class="more" href="/experience">See all experience →</a></section>
   {posts.length > 0 && <section><h2>Blog</h2><PostList posts={posts.slice(0, 2)} /><a class="more" href="/blog">See all posts →</a></section>}
 </Base>

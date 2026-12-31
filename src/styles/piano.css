@@ -21,6 +21,7 @@ header{position:fixed;inset:0 0 auto;z-index:20;background:var(--page);border-bo
 @media(hover:hover){#site-high-c:hover span{opacity:1;visibility:visible}}
 @media(max-width:1150px){#site-piano{margin-right:var(--kw)}}
 .ball{width:14px;height:14px}.ball svg{display:block;width:100%;height:100%}
+/* top is overridden by piano.ts: the ball sits midway between the bottom of the black keys (--bh) and the top of the current key's label, so two-line labels ("Off the Clock") get a higher ball than one-line ones. This value is only the no-JS fallback. */
 #site-rest{position:absolute;z-index:3;top:calc(var(--bh) + 9px);margin-left:-7px;pointer-events:none}
 #site-flyer{position:fixed;left:-7px;top:-7px;z-index:30;pointer-events:none}
 

@@ -1,4 +1,4 @@
-// Sound, the ball and the serve. The header survives page changes, so this runs once.
+// Sound, the ball and the first-visit serve. The header survives page changes, so this runs once.
 const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
 const keys = [...document.querySelectorAll<HTMLAnchorElement>('.key')];
 const rest = $('#site-rest');
@@ -142,6 +142,25 @@ function bounceFrom(was: DOMRect) {
   requestAnimationFrame(() => requestAnimationFrame(() => flight.play()));
 }
 
+// The ball sits midway between the bottom of the black keys and the top of the
+// current key's label. Two-line labels ("Off the Clock") start higher, so their
+// ball sits higher too. Measured live, so it holds at any width or font.
+function placeRest() {
+  if (rest.hidden) return;
+  const i = currentKey();
+  if (i < 0) return;
+  const label = keys[i].querySelector('span');
+  if (!label) return;
+  const piano = $('#site-piano');
+  const bh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bh'));
+  const labelTop = label.getBoundingClientRect().top - piano.getBoundingClientRect().top;
+  const top = labelTop > bh ? (bh + labelTop) / 2 - rest.offsetHeight / 2 : bh + 3;
+  rest.style.top = `${top}px`;
+}
+placeRest();
+document.fonts?.ready.then(placeRest);
+addEventListener('resize', placeRest);
+
 document.addEventListener('astro:after-swap', () => {
   stopServe();
   const i = document.querySelector('.out') ? -1 : currentKey();
@@ -149,12 +168,13 @@ document.addEventListener('astro:after-swap', () => {
   rest.hidden = i < 0;
   if (i < 0) return;
   rest.style.left = `${((i + 0.5) / keys.length) * 100}%`;
+  placeRest();
   if (ballWas && !calm) bounceFrom(ballWas);
 });
 
 /* ---------- serve ----------
-   The ball marks the page you're on. On a first visit it flies in over the page, bounces once and
-   lands on the current key, which points people to the menu. The page stays usable throughout. */
+   On a first visit the ball flies in over the page, bounces once and lands on
+   the current key, which points people to the menu. The page stays usable throughout. */
 const TO_BOUNCE = 430;
 const TO_KEY = 620;
 let frame = 0;
@@ -170,7 +190,7 @@ function stopServe() {
   rest.style.visibility = '';
 }
 
-function serve(withSound: boolean) {
+function serve() {
   if (serving || calm || rest.hidden) return;
   serving = true;
   const r = rest.getBoundingClientRect();
@@ -197,18 +217,13 @@ function serve(withSound: boolean) {
     flyer.hidden = true;
     rest.style.visibility = '';
     ripple = keys.map((k, i) => setTimeout(() => press(k, 150), i * 60));
-    if (withSound) dampAll();
-    if (withSound) keys.forEach((k, i) => play(k, i * 0.06, i === keys.length - 1 ? RING : 0.25));
     ripple.push(setTimeout(stopServe, 570));
   };
   frame = requestAnimationFrame(step);
 }
 
-document.addEventListener('click', (e) => {
-  if ((e.target as Element).closest('[data-serve]')) serve(true);
-});
-
 if (location.pathname === '/' && !store.get('serve-seen')) {
   store.set('serve-seen', '1');
-  serve(false);
+  serve();
 }
+

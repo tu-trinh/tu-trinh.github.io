@@ -4,7 +4,8 @@ import { Image } from 'astro:assets';
 import { shownAuthors } from '../authors';
 interface Props { paper: CollectionEntry<'papers'> }
 const { paper } = Astro.props;
-const { title, authors, marks, venue, year, image, imageAlt, links } = paper.data;
+const { title, authors, marks, venue, year, image, imageAlt } = paper.data;
+const links = [['Paper', paper.data.paper], ['Dataset', paper.data.dataset], ['Code', paper.data.code]].filter(([, url]) => url);
 const { Content } = await render(paper);
 const where = venue && year && !venue.includes(String(year)) ? `${venue}, ${year}` : venue ?? year;
 ---
@@ -17,6 +18,6 @@ const where = venue && year && !venue.includes(String(year)) ? `${venue}, ${year
     <p class="by">{shownAuthors(authors).map(({ text, me }, i) => <>{i > 0 && ', '}{me ? <strong>{text}</strong> : text}</>)}</p>
     {(where || marks) && <p class="by">{where}{marks && <span class="marks">{marks}</span>}</p>}
     <div class="blurb"><Content /></div>
-    {links.length > 0 && <div class="acts">{links.map((l) => <a href={l.url}>{l.label}</a>)}</div>}
+    <div class="acts">{links.map(([label, url]) => <a href={url}>{label}</a>)}</div>
   </div>
 </article>

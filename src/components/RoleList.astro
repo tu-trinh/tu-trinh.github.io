@@ -2,12 +2,47 @@
 import type { Role } from '../data';
 interface Props { roles: Role[]; brief?: boolean }
 const { roles, brief = false } = Astro.props;
+
+/* SHOW / HIDE RULE (applies to every entry, experience and education alike):
+   A description is a list of bullets (lines starting with "- " in the YAML;
+   a description with no such lines counts as a single bullet).
+   - The first SHOWN_BULLETS bullets are always visible.
+   - Any bullets beyond that sit behind a "See more >" toggle ("Collapse ^" when open).
+   - An entry with SHOWN_BULLETS or fewer bullets shows everything, with no toggle.
+   To change the cutoff for the whole site, change SHOWN_BULLETS here. */
+const SHOWN_BULLETS = 2;
+
+const bulletsOf = (description?: string) => {
+  if (!description) return [];
+  const lines = description.split('\n').map((l) => l.trim()).filter(Boolean);
+  const bullets = lines.filter((l) => l.startsWith('- ')).map((l) => l.slice(2));
+  return bullets.length ? bullets : [lines.join(' ')];
+};
+
+// Bold (**like this**) is the only markup a bullet may contain; it is rendered in the list items below.
 ---
 <div class="roles">
-  {roles.map((r) => (
-    <div class="role">
-      <span><strong>{r.place}</strong><br />{r.role}</span><span class="when">{r.dates}</span>
-      {!brief && r.description && <p>{r.description}</p>}
-    </div>
-  ))}
+  {roles.map((r) => {
+    const bullets = brief ? [] : bulletsOf(r.description);
+    const shown = bullets.slice(0, SHOWN_BULLETS);
+    const hidden = bullets.slice(SHOWN_BULLETS);
+    return (
+      <div class="role">
+        <span><strong>{r.place}</strong><br /><em>{r.role}</em></span><span class="when">{r.dates}</span>
+        {shown.length > 0 && (
+          <>
+            <ul class="role-desc">{shown.map((b) => <li>{b.split('**').map((text, i) => i % 2 ? <strong>{text}</strong> : text)}</li>)}</ul>
+            {hidden.length > 0 && (
+              <details>
+                <summary>
+                  <span class="show-more">See more &gt;</span><span class="collapse">Collapse ^</span>
+                </summary>
+                <ul class="role-desc">{hidden.map((b) => <li>{b.split('**').map((text, i) => i % 2 ? <strong>{text}</strong> : text)}</li>)}</ul>
+              </details>
+            )}
+          </>
+        )}
+      </div>
+    );
+  })}
 </div>

@@ -24,7 +24,8 @@ section{margin-top:76px}
 main>h1:not(.post-title),section>h2,.clock>h2{position:relative;z-index:0;width:fit-content}
 main>h1:not(.post-title)::before,section>h2::before,.clock>h2::before{content:'';position:absolute;z-index:-1;inset:.47em -10px -.09em 10px;background:#D4E63A}
 .photo{display:block;width:100%;height:auto;border-radius:8px}
-.links{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;padding:0;margin:24px 0 0;font-weight:500}
+.links{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px;padding:0;margin:24px 0 0;font-weight:500}
+.links li:not(:last-child)::after{content:'';display:inline-block;width:5px;height:5px;margin-left:10px;border-radius:50%;background:var(--soft);vertical-align:middle}
 mark{background:#eef7b0;color:#3d4710;padding:1px 6px;border-radius:3px;font-size:.92em}
 .more{display:inline-block;margin-top:24px;font-weight:600}
 .dated{list-style:none;padding:0;margin:18px 0 0}
@@ -43,6 +44,15 @@ mark{background:#eef7b0;color:#3d4710;padding:1px 6px;border-radius:3px;font-siz
 .role{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:16px 0;border-top:1px solid var(--line)}
 .role p{grid-column:1/-1;margin-top:6px;}
 .roles{margin-top:20px}
+/* experience bullets + the See more toggle (the cutoff rule is in RoleList.astro) */
+.role-desc{grid-column:1/-1;margin:6px 0 0;padding-left:1.25em}
+.role-desc li+li{margin-top:6px}
+.role details{grid-column:1/-1}
+.role summary{list-style:none;cursor:pointer;margin-top:8px;color:var(--link);font-weight:600}
+.role summary::-webkit-details-marker{display:none}
+.role details .collapse{display:none}
+.role details[open ] .collapse{display:inline}
+.role details[open ] .show-more{display:none}
 .out{position:relative;margin-top:40px;height:200px;background:linear-gradient(#fff,#fff) 0 120px/100% 8px no-repeat,var(--green);border-radius:8px}
 .out .ball{position:absolute;left:62%;top:146px}
 .pdf{margin-top:28px;width:100%;aspect-ratio:8.5/11;border:1px solid var(--line);display:block}

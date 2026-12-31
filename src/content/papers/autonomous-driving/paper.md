@@ -4,10 +4,8 @@ authors: Chenran Li, Tu Trinh, Letian Wang, Changliu Liu, Masayoshi Tomizuka, We
 venue: IROS 2022 and IEEE Robotics and Automation Letters
 year: 2022
 released: 2022-07-08
-image: ./autonomous-driving.png
+image: ./figure.png
 imageAlt: "Diagram of possible driving states over time, with the predicted trajectories highlighted"
-links:
-  - label: Paper
-    url: https://arxiv.org/abs/2207.03673
+paper: https://arxiv.org/abs/2207.03673
 ---
-A planner that lets a self-driving car reason about how other drivers will react, using predictions to speed up the search and inferring each driver's preferences along the way.
+A game-theoretic planner that lets self-driving cars reason about how other drivers will react. Trajectory predictions guide its Monte Carlo tree search, and it infers how selfish or courteous the other driver is.

@@ -3,9 +3,9 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const papers = defineCollection({
-  loader: glob({ pattern: '[^_]*.md', base: './src/content/papers' }),
+  loader: glob({ pattern: '[^_]*/paper.md', base: './src/content/papers' }),
   schema: ({ image }) =>
-    z.object({
+    z.strictObject({
       title: z.string(),
       authors: z.string(), // everyone, following the rules in src/authors.ts
       marks: z.string().optional(),
@@ -14,7 +14,10 @@ const papers = defineCollection({
       released: z.coerce.date(), // first release, sets the order
       image: image().optional(),
       imageAlt: z.string().default(''),
-      links: z.array(z.object({ label: z.string(), url: z.string() })).default([]),
+      // The only links a paper can have, always shown in this order.
+      paper: z.url(),
+      dataset: z.url().optional(),
+      code: z.url().optional(),
     }),
 });
 

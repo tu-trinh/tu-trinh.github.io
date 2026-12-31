@@ -5,12 +5,9 @@ marks: "* Equal contribution. † Core contributor"
 venue: Preprint
 year: 2026
 released: 2026-12-22
-image: ./enterprise-atlas.png
+image: ./figure.png
 imageAlt: "Diagram: an agent searches five years of a real company's records and misses an update to an old decision"
-links:
-  - label: Paper
-    url: https://labs.scale.com/papers/agentic-co
-  - label: Twitter thread
-    url: https://x.com/thetututrain/status/2135506470372602028
+paper: https://static.remotasks.com/uploads/6aea2860df47f5c545ab427a/Enterprise_Atlas_Agentic_Co_FINAL.pdf
+dataset: https://huggingface.co/datasets/ScaleAI/enterprise-atlas-agentic-co
 ---
-At work, key decisions hide in 100-reply Slack threads, outdated documents, and one-off comments. This benchmark tests how well agents can find their way through the mess.
+A benchmark to test if agents can do real work inside a real company. We evaluate agents on five years of a US startup's anonymized data, including its outdated records and conflicting information from every major change and pivot.

@@ -5,10 +5,9 @@ marks: "* Equal contribution"
 venue: arXiv
 year: 2026
 released: 2026-10-23
-image: ./barc-bench.png
+image: ./figure.png
 imageAlt: "Chart comparing how often four models are safe at least once in five attempts and in all five attempts"
-links:
-  - label: Paper
-    url: https://arxiv.org/abs/2610.32024
+paper: https://arxiv.org/abs/2610.32024
+dataset: https://huggingface.co/datasets/kellu-scale/SafetyBench-AgentEnv
 ---
-Harmless-sounding office requests that leave room for an agent to do something unsafe.
+We test if agents can stay safe when a benign request in the workplace leaves room for harm. Agents have to infer safety boundaries from environmental context and social norms.

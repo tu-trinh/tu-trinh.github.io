@@ -66,7 +66,7 @@ Our paper on [getting by goal misgeneralization with a little help from a mentor
 
 ## Aug 19, 2024
 
-I started work at [Scale AI](https://scale.com)!
+I started work at [Scale AI](https://scale.com) on the Applied ML team.
 
 ## May 10, 2024
 

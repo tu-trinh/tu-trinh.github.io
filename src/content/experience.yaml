@@ -1,30 +1,71 @@
-# Newest first. The home page leaves out the descriptions.
+# ADD TEACHING EXPERIENCE LATER!!!
+
 - place: Scale AI
   role: Machine Learning Research Engineer
   dates: Aug 2024 to present
-  description: I build benchmarks that test how agents handle ambiguity (HiL-Bench), work with people (Cooperation Bench), and navigate messy workspaces (Enterprise Atlas), plus safety benchmarks such as BARC-Bench and BrowserART. I also train models to get better at asking for help, not overclaiming, and pulling information together, and I lead technical work on evaluations and training data with frontier labs.
+  description: |-
+    - I create **agentic benchmarks in various domains**, such as coding and general enterprise. Most benchmarks are geared towards how agents can act like the ideal coworker, working with humans in the loop. We measure how well agents handle ambiguity (HiL-Bench), collaborate with multiple people (Cooperation Bench), and navigate messy workspaces (Agentic Co.).
+    - Other benchmarks test how **safe** agents can be, under both adversarial (BrowserART) and benign (BARC-Bench) requests.
+    - I also build **post-training pipelines** to improve agent weaknesses in the above behaviors and more, such as avoiding inadvertent side effects and integrating new information into the problem-solving process.
+    - I also lead several projects to **generate eval data and post-training data**. I work with both human annotators and synthetic data generation pipelines.
+    - Many of these benchmark and data projects require **rich, realistic RL environments**, so I've gained experience building those, too.
+    - Before that, I was more applied research- and product-focused. I developed **scalable multi-agent LLM-as-a-judge systems for data quality control (QC)** and helped build the internal platform to customize, iterate on, and run these checks, as well as other agentic operations such as screening, training, and providing feedback to human annotators.
+    - I also had a brief stint in building an agentic **data analysis and text-to-SQL product** for large-scale enterprises.
 
 - place: Berkeley Artificial Intelligence Research Lab
   role: Research Assistant
   dates: Jun 2023 to Aug 2024
-  description: Advised by Stuart Russell, Anca Dragan, and Daniel Brown. I worked on LLM safety, including the StrongREJECT jailbreak benchmark and a way for models to decline questions they're likely to get wrong. I also studied how agents can judge when they've seen enough demonstrations, and when to ask an expert for help.
+  description: |-
+    - I split my time between LLMs and classical RL. I helped build **StrongREJECT**, a benchmark to test the effectiveness of jailbreaks, and studied how token logits and probabilities could help predict answer correctness or abstention necessity.
+    - I also tried to develop LLM classifiers, via both **finetuning and distillation**, to identify and rank polarizing political speech based on the Dignity Index. This work was presented at NICAR 2024.
+    - On the classical RL side, I developed **Bayesian inverse reinforcement learning methodologies** for agents to self-assess when they have received enough demonstrations.
+    - I also researched methods to **mitigate failures in goal misgeneralization** or distribution drift scenarios if the agent could ask experts for help.
+    - I had the chance to be mentored by a lot of amazing people, especially Professor Stuart Russell, Professor Anca Dragan, Professor Daniel Brown, Khanh Nguyen, and Ben Plaut.
 
 - place: PEAK6
   role: Software Engineer Intern
   dates: Summers 2022 and 2023
-  description: I built a pipeline that aggregates billions of rows of market data six times faster than the system before it, and a real-time dashboard for running quality checks on more than 5 TB of data.
+  description: |-
+    - I built a pipeline aggregating **billions of rows of market data**, 6x faster than the existing system, and **designed trading signals** via regression on volume and analyst projections.
+    - I created a **real-time dashboard for monitoring and deploying quality checks** for 5+ TB of data, cutting risk-mitigation time by 60%.
+
+- place: Berkeley Data Science Society
+  role: Contract Consultant -> Contract Project Manager -> Director of Consulting
+  dates: Sep 2019 to May 2023
+  description: |-
+    - As a consultant and project mananger, I participated and led several data science and machine learning projects for clients.
+    - For example, we developed a CSAT evaluation framework using **sentiment analysis and topic modeling** for a work OS company, predicted likelihood of house sales using **accelerated failure time regression** for a real estate company, and predicted accident likelihoods on trucking routes using **autoencoders and PCA** for a workforce safety company.
+    - As the director of consulting, I coordinated client outreach efforts in various industries, recruited and trained project managers and consultants, and mentored project teams.
 
 - place: Mechanical Systems Control Lab, UC Berkeley
   role: Research Assistant
   dates: Sep 2020 to Mar 2022
-  description: Advised by Masayoshi Tomizuka. I designed a path-planning algorithm that helps autonomous vehicles drive in socially compatible ways, published at IROS 2022 and in IEEE Robotics and Automation Letters.
+  description: |-
+    - Advised by Professor Masayoshi Tomizuka, I implemented a **trajectory-splitting planning algorithm** under the MPC framework for autonomous vehicles to optimize obstacle avoidance.
+    - I also helped build a **socially-compatible path-planning algorithm** for autonomous vehicles using Monte Carlo Tree Search and Bayesian inference.
 
 - place: Amazon
   role: Software Engineer Intern
   dates: Summer 2021
-  description: I worked on validating journal entries, using Java and AWS.
+  description: |-
+    - I developed an **automated validation process** for journal entries (JEs) and refactored the team's existing codebase to support customization of JE fields, reducing over 80% of validation blockages.
 
 - place: Salesforce
   role: Software Engineer Intern
   dates: Summer 2020
-  description: I worked on account permissions tooling, using Lightning components and Apex.
+  description: |-
+    - I built and released a software subsystem to **determine customer accounts' effective permissions and required dependencies** based on profiles, roles, and account objects, addressing the top customer request at the time.
+
+- place: Management of Organizations Group
+  role: Research Assistant
+  dates: Sep 2019 to Aug 2020
+  description: |-
+    - Advised by Professor Andreea Gorbatai, I built a **Latent Dirichlet Allocation** model to extract topics from entrepreneurship speeches and articles to study the evolution of entrepreneurial culture over time, contributing to a paper submitted to the Society for the Advancement of Socio-Economics Conference 2020.
+    - I also created a series of NLP models to **analyze sentiment, intensity, abstractness, and super-subordinate relationships in startup pitches** using LIWC, WordNet, and other libraries, to identify language patterns of successful pitches.
+
+- place: Benutech
+  role: Software Engineer Intern
+  dates: Summer 2019
+  description: |-
+    - I designed **database schemas for SQL and NoSQL databases**, then populated them by scraping, extracting, cleaning, manipulating, and organizing millions of U.S. real estate records.
+    - I also developed a web app feature to generate realtor performance reports and managed the development of the corresponding iOS app.

@@ -5,10 +5,10 @@ marks: "* Equal contribution"
 venue: arXiv
 year: 2026
 released: 2026-12-08
-image: ./ai4sci-bench.png
+image: ./figure.png
 imageAlt: "Diagram of one task: a recording of a beating heart goes to an agent, and a verifier compares its maps with the lab expert's"
-links:
-  - label: Paper
-    url: https://arxiv.org/abs/2612.13502
+paper: https://arxiv.org/abs/2612.13502
+dataset: https://huggingface.co/datasets/ScaleAI/AI4SCI-bench
+code: https://github.com/scaleapi/ai4sci-benchmark-public
 ---
-100 real analysis tasks contributed by working scientists. Agents run the software well and struggle with the scientific reasoning.
+A benchmark to test if AI can do science. It offers 100 real-world scientific research tasks developed with scientists and principal investigators from 10+ universities, research institutes, and national labs.

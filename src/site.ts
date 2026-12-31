@@ -10,6 +10,12 @@ export const links = [
   { label: 'Email', url: 'mailto:tutrinh@berkeley.edu' },
 ];
 
+// Home-page previews: exactly three papers and three experience entries, shown in the order listed here
+// (unlike News, which is simply the newest). To change a preview, swap its name below — nothing else to edit.
+// Papers are named by their folder under src/content/papers/; experience entries by their `place:` in experience.yaml.
+export const previewPapers = ['enterprise-atlas', 'cooperation-bench', 'hil-bench'];
+export const previewExperience = ['Scale AI', 'Berkeley Artificial Intelligence Research Lab', 'PEAK6'];
+
 // White keys, C to B. "note" is the pitch in hertz.
 export const whiteKeys = [
   { label: 'About', path: '/', note: 261.63 },

@@ -1,6 +1,6 @@
 /* HOW AUTHOR LISTS WORK (every paper, including new ones)
 
-   In each paper's file (src/content/papers/), `authors:` holds EVERY author:
+   In each paper's file (src/content/papers/<paper>/paper.md), `authors:` holds EVERY author:
      1. In the paper's own order, with names as the paper prints them. Full first names, no initials.
      2. Separated by commas. Never type "..." or "et al." there: the code below shortens long lists.
      3. Symbols go right after the name, only for a special role in the work: equal contribution,

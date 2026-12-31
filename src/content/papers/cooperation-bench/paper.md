@@ -4,12 +4,9 @@ authors: Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Ag
 venue: arXiv
 year: 2026
 released: 2026-12-09
-image: ./cooperation-bench.png
+image: ./figure.png
 imageAlt: "Two comic panels from the paper: every tool works for the agent, but it asks nobody and tells nobody"
-links:
-  - label: Paper
-    url: https://arxiv.org/abs/2612.15271
-  - label: Dataset
-    url: https://huggingface.co/datasets/ScaleAI/cooperation-bench
+paper: https://arxiv.org/abs/2612.15271
+dataset: https://huggingface.co/datasets/ScaleAI/cooperation-bench
 ---
-An agent covers for an employee who is away, working with live colleagues who take time to reply. Agents fail by not asking, not waiting, or not telling the people affected. The best model reliably solves 38.7% of the tasks.
+A benchmark to test if agents can work with people, not just tools, while the environment is constantly shifting. Each task has an agent cover for an absent employee in real time, with simulated colleagues taking minutes to reply and sharing what they know only when asked.

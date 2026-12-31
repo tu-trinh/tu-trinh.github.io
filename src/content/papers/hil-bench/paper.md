@@ -5,10 +5,10 @@ marks: "* Equal contribution"
 venue: ICLR 2027
 year: 2027
 released: 2026-04-10
-image: ./hil-bench.png
+image: ./figure.png
 imageAlt: "Bar chart: models pass 75 to 89% of tasks with full information, but only 4 to 24% when they must ask for it"
-links:
-  - label: Paper
-    url: https://arxiv.org/abs/2604.09408
+paper: https://arxiv.org/abs/2604.09408
+dataset: https://huggingface.co/datasets/ScaleAI/hil-bench
+code: https://github.com/hilbenchauthors/hil-bench
 ---
-Coding agents do well with complete instructions and fall apart when something is missing. HiL-Bench hides realistic blockers inside tasks and scores whether an agent asks the right questions instead of guessing. No frontier model does this well yet, but training shows the judgment can be learned.
+We release a benchmark to test if agents know when to ask for help in SWE and SQL tasks. Every task has a set of blockers that prevents correct completion unless the agent asks a human the right questions. Our Ask-F1 metric considers both over- and under-asking.
