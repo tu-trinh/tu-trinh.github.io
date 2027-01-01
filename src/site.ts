@@ -24,7 +24,7 @@ export const whiteKeys = [
   { label: 'Experience', path: '/experience', note: 349.23 },
   { label: 'Resume', path: '/resume', note: 392 },
   { label: 'Blog', path: '/blog', note: 440 },
-  { label: 'Off the Clock', path: '/off-the-clock', note: 493.88 },
+  { label: 'Beyond Work', path: '/beyond-work', note: 493.88 },
 ];
 
 // Black keys only play. "at" is the position in white-key widths, slightly off-centre as on a real piano.

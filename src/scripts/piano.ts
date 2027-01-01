@@ -143,7 +143,7 @@ function bounceFrom(was: DOMRect) {
 }
 
 // The ball sits midway between the bottom of the black keys and the top of the
-// current key's label. Two-line labels ("Off the Clock") start higher, so their
+// current key's label. Two-line labels ("Beyond Work") start higher, so their
 // ball sits higher too. Measured live, so it holds at any width or font.
 function placeRest() {
   if (rest.hidden) return;
